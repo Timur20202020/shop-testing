@@ -1,0 +1,24 @@
+name: Тест-кейс
+description: Новый тест-кейс
+title: "[TC] "
+labels: ["test-case"]
+body:
+  - type: textarea
+    id: preconditions
+    attributes:
+      label: Предусловия
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги и ожидаемые результаты
+      value: |
+        | № | Шаг | Ожидаемый результат |
+        |---|-----|---------------------|
+        | 1 |     |                     |
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Приоритет
+      options: [High, Medium, Low]
